@@ -1,0 +1,31 @@
+replace date yt link and output path to whatever you want
+
+
+
+
+
+
+get the ids from videos uploaded before a certain date, scraping starts from oldest to newest
+
+yt-dlp --playlist-reverse --sleep-interval 15 --max-sleep-interval 25 --skip-download --print "%(id)s|%(title)s|%(upload_date)s" --datebefore 20241214 https://www.youtube.com/@magyarpeterofficial/streams >> C:\Users\Acer\Desktop\mp\mp_video_data.csv
+
+
+
+
+
+
+
+
+get the ids from videos uploaded before a certain date, scraping starts from newest to oldest
+
+yt-dlp --datebefore "20241214" --skip-download --print "%(id)s|%(title)s|%(upload_date)s" https://www.youtube.com/@magyarpeterofficial/streams > C:\Users\Acer\Desktop\mp\mp_video_data2.csv
+
+
+
+
+
+
+
+after a certain date:
+
+yt-dlp --sleep-interval 10 --max-sleep-interval 20 --skip-download --print "%(id)s|%(title)s|%(upload_date)s" --dateafter 20251010 https://www.youtube.com/@magyarpeterofficial/streams >> C:\Users\Acer\Desktop\mp\mp_video_data3.csv
